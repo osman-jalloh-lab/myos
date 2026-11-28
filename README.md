@@ -36,3 +36,7 @@ context carry over. The app's own model provider falls back automatically (Groq 
 ## Important
 These src/ files are scaffolding stubs with TODOs. Claude Code implements them in
 stages per the spec. Stage 1 is planning only, no feature code. Do not skip stages.
+
+## License
+
+Copyright (c) 2026 Osman Jalloh / LAVAALL. All rights reserved.
